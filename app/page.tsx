@@ -98,7 +98,7 @@ export default function Home() {
             <div className="md:col-span-5">
               <div className="relative flex aspect-[4/5] items-center justify-center overflow-hidden rounded-2xl border border-[#E7E2D8] bg-[#EFEAE1] shadow-xl">
                 <img
-                  src="/images/portrait.jpg"
+                  src="/images/portrait.png"
                   alt="Hemarūpa Caitanya Dāsa"
                   className="h-full w-full object-cover"
                 />
